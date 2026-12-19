@@ -32,12 +32,15 @@
 
 ---
 
+
 ## 🚀 My Projects
 
 | Project | Description |
 |---|---|
-| 🐍 Python Expense Tracker | Manage personal expenses using Python and JSON. |
+| 💱 Python Expense Tracker | Manage personal expenses using Python and JSON. |
 | 🌱 Crop Disease Detection | Exploring crop disease prediction using Python and Flask. |
+| 📊 Retail Sales Data Analysis | Analysing retail sales data using Python, Pandas, and Matplotlib to identify sales trends, category performance, and top-selling products. |
+
 
 ---
 
