@@ -27,7 +27,7 @@
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode,powerbi,excel" />
 </p>
 
 ---
